@@ -2,5 +2,8 @@
 
 <div align="center">
   fang or whatever | older | he/him 
-  i'm a rude ppl so back off if you cant handle it
+</div>
+
+<div align="center">
+  19- dni
 </div>
