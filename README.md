@@ -5,5 +5,5 @@
 </div>
 
 <div align="center">
-  19- dni
+ 18- dni
 </div>
